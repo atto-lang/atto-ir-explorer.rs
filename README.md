@@ -28,3 +28,7 @@ Run the tests with `cargo test --locked`.
 This explorer uses a small interchange format. Compiler adapters for AST, HIR, LLVM or machine code are future work.
 
 This project covers the scope proposed under `atto-inspect.rs`.
+
+## Input limits
+
+Standard input is limited to 1 MiB.
