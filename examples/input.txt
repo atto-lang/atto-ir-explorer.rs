@@ -1,0 +1,6 @@
+block entry
+block done
+insn entry add %a %b
+insn entry br done
+edge entry done
+insn done ret %sum
