@@ -105,7 +105,7 @@ mod tests {
     #[test]
     fn example() {
         assert_eq!(
-            run(include_str!("../examples/input.txt"), &["entry".to_owned()]).unwrap(),
+            run(include_str!("../../examples/input.txt"), &["entry".to_owned()]).unwrap(),
             "entry:\n  add %a %b\n  br done\nsuccessors: done\n"
         );
     }
